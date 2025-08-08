@@ -1,6 +1,6 @@
 # 🎓 C Programming for BCA Students | YouTube Course Code
 
-Welcome to the official code repository for the **C Programming Full Course Playlist** on [YouTube](https://www.youtube.com/@ManishChaurasia-k1s) 🎥 — designed specifically for **BCA 1st Year students** and absolute beginners.
+Welcome to the official code repository for the **C Programming Full Course Playlist** on [YouTube](www.youtube.com/@TechStackSimplified-2027) 🎥 — designed specifically for **BCA 1st Year students** and absolute beginners.
 
 Here you'll find well-organized code files, practice assignments, and extra notes matching each video in the series.
 
